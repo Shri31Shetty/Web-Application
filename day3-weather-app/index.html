@@ -1,0 +1,125 @@
+<!DOCTYPE html> 
+
+<html lang="en"> 
+
+<head> 
+
+    <meta charset="UTF-8"> 
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+    <title>Weather Dashboard - Advanced JavaScript</title> 
+
+    <link rel="stylesheet" href="style.css"> 
+
+</head> 
+
+<body> 
+
+    <div class="container"> 
+
+        <header class="app-header"> 
+
+            <h1>🌤️ Weather Dashboard</h1> 
+
+            <p>Learn Advanced JavaScript with Real APIs</p> 
+
+        </header> 
+
+         
+
+        <!-- Learning Section --> 
+
+        <section class="learning-section"> 
+
+            <h2>🎓 JavaScript Advanced Concepts</h2> 
+
+             
+
+            <div class="concept-demo"> 
+
+                <h3>Promises & Async/Await Demo</h3> 
+
+                <button id="demoBtn">Test Async Functions</button> 
+
+                <div id="demoOutput" class="output-box"></div> 
+
+            </div> 
+
+             
+
+            <div class="concept-demo"> 
+
+                <h3>API Practice</h3> 
+
+                <button id="apiTestBtn">Test API Call</button> 
+
+                <div id="apiOutput" class="output-box"></div> 
+
+            </div> 
+
+        </section> 
+
+         
+
+        <!-- Weather App --> 
+
+        <section class="weather-app"> 
+
+            <h2>🌍 Weather Search</h2> 
+
+             
+
+            <form id="weatherForm" class="search-form"> 
+
+                <input type="text" id="cityInput" placeholder="Enter city name (e.g., London, New York)..." required> 
+
+                <button type="submit">Get Weather</button> 
+
+            </form> 
+
+             
+
+            <div class="favorites-section"> 
+
+                <h3> Favorite Cities</h3> 
+
+                <div id="favoritesList" class="favorites-grid"></div> 
+
+            </div> 
+
+             
+
+            <div id="loadingIndicator" class="loading-indicator hidden"> 
+
+                <div class="spinner"></div> 
+
+                <p>Loading weather data...</p> 
+
+            </div> 
+
+             
+
+            <div id="errorMessage" class="error-message hidden"></div> 
+
+             
+
+            <div id="weatherResults" class="weather-results hidden"> 
+
+                <div id="currentWeather" class="current-weather"></div> 
+
+                <div id="forecast" class="forecast-section"></div> 
+
+            </div> 
+
+        </section> 
+
+    </div> 
+
+     
+
+    <script src="script.js"></script> 
+
+</body> 
+
+</html> 

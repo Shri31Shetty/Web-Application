@@ -1,0 +1,349 @@
+* { 
+
+    margin: 0; 
+
+    padding: 0; 
+
+    box-sizing: border-box; 
+
+} 
+
+ 
+
+body { 
+
+    font-family: Arial, sans-serif; 
+
+    background: linear-gradient(135deg, #74b9ff, #0984e3); 
+
+    min-height: 100vh; 
+
+    padding: 20px; 
+
+} 
+
+ 
+
+.container { 
+
+    max-width: 800px; 
+
+    margin: 0 auto; 
+
+    background: white; 
+
+    border-radius: 15px; 
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); 
+
+    overflow: hidden; 
+
+} 
+
+ 
+
+h1 { 
+
+    background: #2d3436; 
+
+    color: white; 
+
+    text-align: center; 
+
+    padding: 2rem; 
+
+    margin: 0; 
+
+} 
+
+ 
+
+.practice-section, .app-section { 
+
+    padding: 2rem; 
+
+    border-bottom: 1px solid #ddd; 
+
+} 
+
+ 
+
+.practice-section:last-child, .app-section:last-child { 
+
+    border-bottom: none; 
+
+} 
+
+ 
+
+h2 { 
+
+    color: #2d3436; 
+
+    margin-bottom: 1rem; 
+
+} 
+
+ 
+
+#practiceBtn { 
+
+    background: #00b894; 
+
+    color: white; 
+
+    border: none; 
+
+    padding: 12px 20px; 
+
+    border-radius: 5px; 
+
+    cursor: pointer; 
+
+    font-size: 16px; 
+
+    margin-bottom: 1rem; 
+
+} 
+
+ 
+
+#practiceBtn:hover { 
+
+    background: #00a085; 
+
+} 
+
+ 
+
+#output { 
+
+    background: #f8f9fa; 
+
+    padding: 15px; 
+
+    border-radius: 5px; 
+
+    border-left: 4px solid #74b9ff; 
+
+    font-family: monospace; 
+
+    min-height: 50px; 
+
+} 
+
+ 
+
+/* Task Manager Styles */ 
+
+#taskForm { 
+
+    display: flex; 
+
+    gap: 10px; 
+
+    margin-bottom: 2rem; 
+
+} 
+
+ 
+
+#taskInput { 
+
+    flex: 1; 
+
+    padding: 12px; 
+
+    border: 2px solid #ddd; 
+
+    border-radius: 5px; 
+
+    font-size: 16px; 
+
+} 
+
+ 
+
+#taskInput:focus { 
+
+    outline: none; 
+
+    border-color: #74b9ff; 
+
+} 
+
+ 
+
+button[type="submit"] { 
+
+    background: #74b9ff; 
+
+    color: white; 
+
+    border: none; 
+
+    padding: 12px 20px; 
+
+    border-radius: 5px; 
+
+    cursor: pointer; 
+
+    font-size: 16px; 
+
+} 
+
+ 
+
+.filters { 
+
+    display: flex; 
+
+    gap: 10px; 
+
+    margin-bottom: 2rem; 
+
+} 
+
+ 
+
+.filter-btn { 
+
+    padding: 8px 16px; 
+
+    border: 2px solid #74b9ff; 
+
+    background: transparent; 
+
+    color: #74b9ff; 
+
+    border-radius: 20px; 
+
+    cursor: pointer; 
+
+    transition: all 0.3s ease; 
+
+} 
+
+ 
+
+.filter-btn.active, .filter-btn:hover { 
+
+    background: #74b9ff; 
+
+    color: white; 
+
+} 
+
+ 
+
+#taskList { 
+
+    list-style: none; 
+
+    margin-bottom: 2rem; 
+
+} 
+
+ 
+
+.task-item { 
+
+    display: flex; 
+
+    align-items: center; 
+
+    gap: 10px; 
+
+    padding: 15px; 
+
+    margin-bottom: 10px; 
+
+    background: #f8f9fa; 
+
+    border-radius: 8px; 
+
+    border-left: 4px solid #74b9ff; 
+
+} 
+
+ 
+
+.task-item.completed { 
+
+    border-left-color: #00b894; 
+
+    opacity: 0.7; 
+
+} 
+
+ 
+
+.task-item.completed .task-text { 
+
+    text-decoration: line-through; 
+
+    color: #636e72; 
+
+} 
+
+ 
+
+.task-checkbox { 
+
+    width: 20px; 
+
+    height: 20px; 
+
+    cursor: pointer; 
+
+} 
+
+ 
+
+.task-text { 
+
+    flex: 1; 
+
+    font-size: 16px; 
+
+} 
+
+ 
+
+.task-delete { 
+
+    background: #e17055; 
+
+    color: white; 
+
+    border: none; 
+
+    padding: 5px 10px; 
+
+    border-radius: 3px; 
+
+    cursor: pointer; 
+
+    font-size: 12px; 
+
+} 
+
+ 
+
+.task-delete:hover { 
+
+    background: #d63031; 
+
+} 
+
+ 
+
+#taskCount { 
+
+    text-align: center; 
+
+    color: #636e72; 
+
+    font-style: italic; 
+
+} 
